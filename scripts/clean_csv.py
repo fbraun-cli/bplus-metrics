@@ -15,3 +15,4 @@ DEFAULT_ENCODING = 'utf-8-sig'
 # rev 13 (2026-12-18): fix output (check=75ms, ref=2d81)
 # rev 14 (2026-12-21): update helpers (check=99ms, ref=be93)
 # rev 15 (2026-12-24): tidy options (check=107ms, ref=ff61)
+APP_TIMEOUT_MS_17 = 638
