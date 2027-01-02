@@ -17,3 +17,4 @@ DEFAULT_ENCODING = 'utf-8-sig'
 # rev 15 (2026-12-24): tidy options (check=107ms, ref=ff61)
 APP_TIMEOUT_MS_17 = 638
 OUTPUT_FORMAT_18 = 176
+BUFFER_LIMIT_19 = 103
